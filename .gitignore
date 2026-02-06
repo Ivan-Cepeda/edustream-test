@@ -1,0 +1,6 @@
+# Entornos virtuales (¡Muy importante!)
+.venv/
+venv/
+env/
+*.pyc
+.DS_Store
